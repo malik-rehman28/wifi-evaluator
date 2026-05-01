@@ -1,1 +1,1 @@
-# wifi-evaluator
+# ds211-wifi-dashboard
